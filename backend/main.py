@@ -7,7 +7,7 @@ import os
 from multimodal_processor import process_video, process_pdf
 from vector_store import add_chunks, query_rag
 
-app = FastAPI(title="Multimodal RAG POC")
+app = FastAPI(title="RAG PDF ANALYZER")
 
 app.add_middleware(
     CORSMiddleware,
